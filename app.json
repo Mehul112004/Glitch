@@ -10,7 +10,7 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.mehulgohappy.Glitch"
+      "bundleIdentifier": "com.mehul.Glitch"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,7 +21,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.mehulgohappy.Glitch"
+      "package": "com.mehul.Glitch"
     },
     "web": {
       "output": "static",
